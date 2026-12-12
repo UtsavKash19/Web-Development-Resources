@@ -550,6 +550,7 @@ These are tools that I use often and that I find useful.
 
 # JSON
 
+- [BestJSON](https://bestjson.com/json-repair): repair malformed JSON locally in the browser and preview proposed syntax changes
 - [JSON generator](https://next.json-generator.com/): generate a lot of custom JSON for your app/site
 - [JSON Editor Online](https://jsoneditoronline.org/): view/edit JSON in a better format
 - [fx](https://github.com/antonmedv/fx): Command-line tool and terminal JSON viewer 🔥
