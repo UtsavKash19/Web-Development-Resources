@@ -535,6 +535,7 @@ These are tools that I use often and that I find useful.
 - [jsonbin](https://jsonbin.org/): A personal JSON store as a RESTful service
 - [test-cors.org](http://www.test-cors.org/)
 - [Reqres](https://reqres.in/): A hosted REST-API ready to respond to your AJAX requests
+- [AllRatesToday](https://allratestoday.com/open-api/): JSON exchange rates from central banks, usable without an API key
 - [Mirage JS](https://miragejs.com/): An API mocking library for frontend developers
 - [Postwoman](https://postwoman.io/): API request builder
 
