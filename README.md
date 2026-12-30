@@ -550,6 +550,7 @@ These are tools that I use often and that I find useful.
 - [graphql-lodash](https://github.com/APIs-guru/graphql-lodash): 🛠 Data manipulation for GraphQL queries with lodash syntax
 
 # JSON
+- [Prism](https://github.com/ThamaraiselvanS2005/prism): compare two translation JSON files locally to find missing keys and changed placeholders
 
 - [BestJSON](https://bestjson.com/json-repair): repair malformed JSON locally in the browser and preview proposed syntax changes
 - [JSON generator](https://next.json-generator.com/): generate a lot of custom JSON for your app/site
