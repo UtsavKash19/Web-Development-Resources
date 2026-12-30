@@ -536,6 +536,7 @@ These are tools that I use often and that I find useful.
 - [test-cors.org](http://www.test-cors.org/)
 - [Reqres](https://reqres.in/): A hosted REST-API ready to respond to your AJAX requests
 - [AllRatesToday](https://allratestoday.com/open-api/): JSON exchange rates from central banks, usable without an API key
+- [Health Vietnam OpenAPI & MCP](https://healthvietnam.com/openapi.json): Zero-auth OpenAPI 3.1 REST endpoints and Streamable HTTP Remote MCP (`https://healthvietnam.com/mcp`) exposing 60 clinical calculators and Vietnam health directories, usable without an API key
 - [Mirage JS](https://miragejs.com/): An API mocking library for frontend developers
 - [Postwoman](https://postwoman.io/): API request builder
 
