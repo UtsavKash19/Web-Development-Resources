@@ -649,6 +649,7 @@ Accessibility is an extremely important part of any web project. While the SOW, 
 - [Inclusive Components](https://inclusive-components.design/): A blog trying to be a pattern library. All about designing inclusive web interfaces, piece by piece.
 - [Color contrast checker](http://leaverou.github.io/contrast-ratio/)
 - [Accessible color palette builder](https://toolness.github.io/accessible-color-matrix/): An prototype to help designers build accessible color palettes
+- [Pik](https://actnow.dev/pik): Desktop color picker for Mac and Windows that checks the WCAG contrast of any two colors on screen and copies them as CSS. Paid, with a 15-day trial; in beta
 - [Practical ARIA Examples](http://heydonworks.com/practical_aria_examples/)
 - [Nutrition Cards for Accessible Components A11Y Expectations](https://davatron5000.github.io/a11y-nutrition-cards/)
 - [Web Accessibility Tutorials](https://www.w3.org/WAI/tutorials/): Guidance on how to create websites that meet WCAG
