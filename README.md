@@ -436,6 +436,7 @@ These are tools that I use often and that I find useful.
 ## CLI apps
 
 - [serve](https://github.com/zeit/serve): Static file serving and directory listing
+- [Proxy Workbench](https://github.com/DavidVoitenko/proxy-workbench): Free, open-source VPN and free proxy toolkit with a Python CLI and local proxy gateway for checking connections to authorized web services; public servers are operated by third parties.
 - [awesome-cli-apps](https://github.com/agarrharr/awesome-cli-apps): A curated list of command line apps
 - [SpaceVim](https://github.com/SpaceVim/SpaceVim): A community-driven modular vim distribution - The ultimate vim configuration
 
